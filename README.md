@@ -22,7 +22,7 @@
   </tr>
  <tr>
     <td>
-      <a href="https://github.com/IAmGreyBunny/95662-Introduction-To-Machine-Learning/blob/main/documents/Project%20Brief.pdf"> Report </a>
+      <a href="https://github.com/IAmGreyBunny/95662-Introduction-To-Machine-Learning/blob/main/documents/Project%20Brief.pdf"> Project Brief </a>
     </td>
     <td>
       Project Brief
@@ -38,7 +38,7 @@
   </tr>
  <tr>
     <td>
-      <a href="https://github.com/IAmGreyBunny/95662-Introduction-To-Machine-Learning/blob/main/documents/Oral%20Presentation%20Slides.pdf"> Main.ipynb </a>
+      <a href="https://github.com/IAmGreyBunny/95662-Introduction-To-Machine-Learning/blob/main/documents/Oral%20Presentation%20Slides.pdf"> Oral Presentation Slides </a>
     </td>
     <td>
       Oral Presentation Slides
