@@ -20,12 +20,28 @@
       Code for attempted data augmentations
     </td>
   </tr>
+ <tr>
+    <td>
+      <a href="https://github.com/IAmGreyBunny/95662-Introduction-To-Machine-Learning/blob/main/documents/Project%20Brief.pdf"> Report </a>
+    </td>
+    <td>
+      Project Brief
+    </td>
+  </tr>
   <tr>
     <td>
       <a href="https://github.com/IAmGreyBunny/95662-Introduction-To-Machine-Learning/blob/main/Learning%20a%20Neural%20Calculator%20CNN%20Regression%20and%20Transformer.pdf"> Report </a>
     </td>
     <td>
       Final written report
+    </td>
+  </tr>
+ <tr>
+    <td>
+      <a href="https://github.com/IAmGreyBunny/95662-Introduction-To-Machine-Learning/blob/main/documents/Oral%20Presentation%20Slides.pdf"> Main.ipynb </a>
+    </td>
+    <td>
+      Oral Presentation Slides
     </td>
   </tr>
 </table>
